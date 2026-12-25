@@ -1,0 +1,6 @@
+{
+  "name": "Longevity Science Ranker",
+  "description": "Interactive educational database and routine tracker analyzing 50 popular longevity and healthspan concepts across exercise, nutrition, sleep, and lifestyle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
