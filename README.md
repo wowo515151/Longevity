@@ -6,9 +6,7 @@ Literature reviewed **December 2026**.
 
 ## Live Site (GitHub Pages)
 
-**[Open Longevity Science Ranker on GitHub Pages](https://<your-github-username>.github.io/<repository-name>/)**
-
-> Replace `<your-github-username>` and `<repository-name>` above with your GitHub username and repository name after pushing and enabling GitHub Pages.
+**[Open Longevity Science Ranker on GitHub Pages](https://wowo515151.github.io/Longevity/)**
 
 ## ⚠️ Medical & Educational Disclaimer
 
